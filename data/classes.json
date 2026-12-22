@@ -1,11 +1,11 @@
 {
   "photo": "/images/Principal.jpg",
-  "photoAlt": "PLACEHOLDER - describe this photo, e.g. \"Students working through problems in a Year 11 class\".",
+  "photoAlt": "James Gao, Principal of Target Coaching College",
   "intro": "We specialise in high-quality mathematics tutoring for students from Year 6 to Year 12, supporting learners at all ability levels – from building strong foundations to excelling in advanced courses. Our teaching focuses on developing clear understanding, confidence, and effective problem-solving skills, rather than rote memorisation.",
   "groupLessons": "All lessons are conducted face-to-face in the classroom to encourage engagement and direct interaction. For added flexibility, lessons are broadcast live, allowing students to attend online via Microsoft Teams if they are unable to be physically present.",
   "individualLessons": "We also offer individual one-on-one tutoring, providing personalised instruction targeted to the student's specific strengths, challenges, and learning pace. These sessions are ideal for focused support, exam preparation, or customised learning plans.",
-  "termLabel": "2026 Term 1",
-  "termDates": "Saturday, 24 January – Friday, 3 April",
+  "termLabel": "2027 Term 1",
+  "termDates": "Saturday 30 January – Friday 9 April 2027",
   "features": [
     "Graded classes based on exams.",
     "Termly exams with feedback and performance reports.",
@@ -17,38 +17,45 @@
   "groups": [
     {
       "title": "Years 6–8",
-      "lessonDuration": "1.5-hour lesson / week",
+      "lessonDuration": "Year 7: 1.5-hour lesson / week, Year 8: 2-hour lesson / week",
       "schedule": [
-        "Year X | Wednesday 4pm",
-        "Year X | Saturday 9am",
-        "Year X | Sunday 10am"
+        "Year 7 | Saturday 11:15am–12:45pm",
+        "Year 7 | Wednesday 4:30–6:00pm",
+        "Year 8 | Saturday 4:30–6:30pm",
+        "Year 8 | Sunday 3:30–5:30pm",
+        "Year 8 | Thursday 4:30–6:30pm"
       ]
     },
     {
       "title": "Years 9–10",
-      "lessonDuration": "1.5-hour lesson / week",
+      "lessonDuration": "2-hour lesson / week",
       "schedule": [
-        "Year X | Wednesday 4pm",
-        "Year X | Saturday 9am",
-        "Year X | Sunday 10am"
+        "Year 9 | Sunday 9:00–11:00am",
+        "Year 9 | Saturday 11:15am–1:15pm",
+        "Year 9 | Saturday 2:00–4:00pm",
+        "Year 9 | Thursday 4:30–6:30pm",
+        "Year 10 | Sunday 2:00–4:00pm",
+        "Year 10 | Saturday 9:00–11:00am",
+        "Year 10 | Sunday 3:30–5:30pm",
+        "Year 10 | Tuesday 4:30–6:30pm"
       ]
     },
     {
       "title": "Years 11–12 (2U/3U)",
-      "lessonDuration": "1.5-hour lesson / week",
+      "lessonDuration": "3-hour lesson / week (Year 12 2U only: 2 hours)",
       "schedule": [
-        "Year X | Wednesday 4pm",
-        "Year X | Saturday 9am",
-        "Year X | Sunday 10am"
+        "Year 11 | Wednesday 4:30–7:30pm",
+        "Year 11 | Saturday 2:00–5:00pm",
+        "Year 12 3U/2U | Thursday 4:30–7:30pm",
+        "Year 12 3U/2U | Sunday 9:00am–12:00pm",
+        "Year 12 2U only | Wednesday 4:30–6:30pm"
       ]
     },
     {
       "title": "Years 11–12 (4U)",
-      "lessonDuration": "1.5-hour lesson / week",
+      "lessonDuration": "3-hour lesson / week",
       "schedule": [
-        "Year X | Wednesday 4pm",
-        "Year X | Saturday 9am",
-        "Year X | Sunday 10am"
+        "Year 12 4U | Saturday 2:00–5:00pm"
       ]
     }
   ]
