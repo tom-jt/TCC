@@ -1,34 +1,21 @@
 {
-  "subheading": "HSC results of our students for ????",
-  "stateRanks": [{ "name": "John D", "result": "14th for 2U Maths" }],
-  "atar": [
-    { "name": "John D", "result": "10" },
-    { "name": "John D", "result": "10" },
-    { "name": "John D", "result": "10" },
-    { "name": "John D", "result": "10" },
-    { "name": "John D", "result": "10" }
-  ],
-  "extension2": [
-    { "name": "John D", "result": "10" },
-    { "name": "John D", "result": "10" },
-    { "name": "John D", "result": "10" },
-    { "name": "John D", "result": "10" },
-    { "name": "John D", "result": "10" },
-    { "name": "John D", "result": "10" },
-    { "name": "John D", "result": "10" },
-    { "name": "John D", "result": "10" }
-  ],
-  "extension1": [
-    { "name": "John D", "result": "10" },
-    { "name": "John D", "result": "10" },
-    { "name": "John D", "result": "10" },
-    { "name": "John D", "result": "10" }
-  ],
-  "advanced2": [
-    { "name": "John D", "result": "10" },
-    { "name": "John D", "result": "10" },
-    { "name": "John D", "result": "10" },
-    { "name": "John D", "result": "10" },
-    { "name": "John D", "result": "10" }
+  "subheading": "With Outstanding Results",
+  "categories": [
+    {
+      "heading": "NSW State Ranks",
+      "entries": [
+        { "name": "4U Maths", "result": "6 students" },
+        { "name": "3U Maths", "result": "2 students" },
+        { "name": "2U Maths", "result": "3 students" }
+      ]
+    },
+    {
+      "heading": "HSC mark 100",
+      "entries": [
+        { "name": "4U Maths", "result": "5 students" },
+        { "name": "3U Maths", "result": "10 students" },
+        { "name": "2U Maths", "result": "6 students" }
+      ]
+    }
   ]
 }

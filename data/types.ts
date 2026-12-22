@@ -6,14 +6,16 @@ export interface GeneralContent {
 
 export interface Notice {
   title: string;
-  date: string;
+  /** Optional line shown under the title. */
+  date?: string;
   body: string;
 }
 
 export interface NoticeboardContent {
   principalPhoto: string;
-  principalQuote: string;
-  principalAttribution: string;
+  principalName: string;
+  quote: string;
+  quoteAttribution: string;
   notices: Notice[];
 }
 
@@ -46,18 +48,19 @@ export interface HolidayContent {
   mockExams: string;
 }
 
-export interface StudentResult {
+export interface ResultEntry {
   name: string;
   result: string;
 }
 
+export interface ResultCategory {
+  heading: string;
+  entries: ResultEntry[];
+}
+
 export interface ResultsContent {
   subheading: string;
-  stateRanks: StudentResult[];
-  atar: StudentResult[];
-  extension2: StudentResult[];
-  extension1: StudentResult[];
-  advanced2: StudentResult[];
+  categories: ResultCategory[];
 }
 
 /**

@@ -1,27 +1,24 @@
 {
   "principalPhoto": "/images/Principal.jpg",
-  "principalQuote": "PLACEHOLDER for a very motivational quote here.",
-  "principalAttribution": "– James Gao, Principal",
+  "principalName": "James Gao, Principal",
+  "quote": "The only way to learn mathematics is to do mathematics.",
+  "quoteAttribution": "— Paul Halmos",
   "notices": [
     {
-      "title": "Group Lessons",
-      "date": "Monday, 28 September 2026",
-      "body": "Lessons for Term 4 begin 14/10/2016."
+      "title": "Holiday Program",
+      "body": "2027 January School Holiday program: Monday 25 January – Friday 29 January, 2027."
     },
     {
       "title": "Group Lessons",
-      "date": "Saturday, 24 January 2026",
-      "body": "Lessons for Term 2 begin XX/XX/XXXX."
+      "body": "2027 Term 1 classes start on Saturday 30 January and end on Friday 9 April 2027."
+    },
+    {
+      "title": "Holiday Program",
+      "body": "2027 April Holiday program: Monday 12 April – Friday 16 April 2027."
     },
     {
       "title": "Group Lessons",
-      "date": "Saturday, 24 January 2026",
-      "body": "Lessons for Term 2 begin XX/XX/XXXX."
-    },
-    {
-      "title": "Group Lessons",
-      "date": "Saturday, 24 January 2026",
-      "body": "Lessons for Term 2 begin XX/XX/XXXX."
+      "body": "2027 Term 2 classes start on Saturday 24 April and end on Friday 2 July 2027."
     }
   ]
 }

@@ -58,7 +58,8 @@ const ClassArrangementBlock = ({
                 </span>
               )}
               <span className="tabular text-base md:text-lg text-neutral-800 dark:text-neutral-200">
-                {when}
+                {/* Word joiners keep a range like "3:30–5:30pm" on one line. */}
+                {when.replace(/–/g, "\u2060–\u2060")}
               </span>
             </li>
           );
