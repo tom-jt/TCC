@@ -11,9 +11,11 @@ const NoticeboardAnnouncement = ({ title, date, body }: Notice) => {
           <Megaphone size={20} className="text-accent-brand shrink-0" aria-hidden="true" />
           {title}
         </h3>
-        <p className="text-sm md:text-base text-left text-neutral-500 dark:text-neutral-400">
-          {date}
-        </p>
+        {date && (
+          <p className="text-sm md:text-base text-left text-neutral-500 dark:text-neutral-400">
+            {date}
+          </p>
+        )}
         <p className="text-sm md:text-base max-w-sm">{body}</p>
       </Panel>
     </CarouselItem>

@@ -24,10 +24,10 @@ or a missing quote mark.
 | File               | Controls                                                                                                   |
 | ------------------ | ---------------------------------------------------------------------------------------------------------- |
 | `general.json`     | The tagline under the title on the front page, the sentence under the "Enrol" heading, and the logo image. |
-| `noticeboard.json` | The principal's photo and quote, plus every notice in the noticeboard carousel.                            |
+| `noticeboard.json` | The principal's photo and name, the quote, plus every notice in the noticeboard carousel.                  |
 | `classes.json`     | The "Our Classes" section, and all class times in the Class Arrangement timeline.                          |
 | `holiday.json`     | The "Holiday Program" section.                                                                             |
-| `results.json`     | All student results (state ranks, ATAR, and each subject).                                                 |
+| `results.json`     | The summary of student results (state ranks and HSC marks of 100).                                         |
 | `contact.json`     | Address, phone numbers, WeChat IDs, email, and the map link in the footer.                                 |
 
 `types.ts` is not a content file — leave it alone.
@@ -42,10 +42,12 @@ existing block and change the text, or delete a block to remove that notice.
 ```json
 {
   "title": "Group Lessons",
-  "date": "Saturday, 24 January 2026",
-  "body": "Lessons for Term 2 begin 12/05/2026."
+  "date": "Saturday 24 April 2027",
+  "body": "2027 Term 2 classes start today."
 }
 ```
+
+`"date"` is optional — leave that line out if the text already says the date.
 
 Remember: commas between blocks, none after the last one. If you delete every
 notice, the whole noticeboard section disappears from the page.
@@ -69,24 +71,23 @@ remove one by deleting its block.
 To update the term shown at the top of that section, edit `"termLabel"` and
 `"termDates"`.
 
-### Add a student result
+### Change the student results
 
-In `results.json`. Each result is one line with the student's name and their
-result. Add a line to the relevant list:
+In `results.json`. The results are a summary, not a list of individual
+students. Each block in `"categories"` is one heading with its own lines:
 
 ```json
-"atar": [
-  { "name": "Jane S", "result": "99.85" },
-  { "name": "John D", "result": "99.20" }
-]
+{
+  "heading": "HSC mark 100",
+  "entries": [
+    { "name": "4U Maths", "result": "5 students" },
+    { "name": "3U Maths", "result": "10 students" }
+  ]
+}
 ```
 
-The lists are `"stateRanks"`, `"atar"`, `"extension2"` (4U), `"extension1"`
-(3U) and `"advanced2"` (2U). Emptying a list (`[]`) hides that heading from
-the page.
-
-Change `"subheading"` to update the year line, e.g. `"HSC results of our
-students for 2026"`.
+Emptying a list (`[]`) hides that heading from the page. Change
+`"subheading"` to update the line under the section title.
 
 ### Change contact details
 
@@ -115,7 +116,7 @@ uses to understand the image, so change it whenever you change the photo:
 "photoAlt": "Students working through problems in a Year 11 class"
 ```
 
-Both currently say `PLACEHOLDER` because the photos are still stand-ins.
+The photos in `public/placeholders/` are still stand-ins and need replacing.
 
 ### Change contact details for search engines
 
