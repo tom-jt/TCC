@@ -85,7 +85,13 @@ const Classes = () => {
       </div>
 
       {/* Class Arrangement */}
-      <Timeline data={data} header={timelineHeader} />
+      <div
+        id="class-times"
+        tabIndex={-1}
+        className="scroll-mt-44 outline-none"
+      >
+        <Timeline data={data} header={timelineHeader} />
+      </div>
     </section>
   );
 };
