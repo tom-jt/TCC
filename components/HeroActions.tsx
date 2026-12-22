@@ -40,9 +40,9 @@ const HeroActions = () => {
         Enquire Now
       </Link>
       <Link
-        href={getSection("classes")?.path ?? "/classes"}
+        href={`${getSection("classes")?.path ?? "/classes"}#class-times`}
         prefetch={false}
-        onClick={handleClick("classes")}
+        onClick={handleClick("class-times")}
         className="btn-outline rounded-xs px-6 py-3 text-base font-medium border border-neutral-400 text-neutral-900 dark:border-neutral-600 dark:text-zinc-50 text-center"
       >
         See Class Times

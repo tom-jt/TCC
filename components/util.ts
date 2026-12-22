@@ -1,7 +1,7 @@
 import { getSection } from "@/lib/sections";
 
 /**
- * Move to a section of the single-page site.
+ * Move to a section of the single-page site, or to an element inside one.
  *
  * Three things have to happen together, which is why they live here rather than
  * in each caller: the page scrolls, the address bar updates so the section can
@@ -16,7 +16,8 @@ export function scrollToId(id: string) {
   const element = document.getElementById(id);
   if (!element) return;
 
-  const section = getSection(id);
+  const sectionId = element.closest("[data-section]")?.id ?? id;
+  const section = getSection(sectionId);
   if (section && window.location.pathname !== section.path) {
     // pushState, not replaceState: a click is an intentional navigation, so
     // Back should return to the section the visitor came from. Passive

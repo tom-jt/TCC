@@ -21,8 +21,16 @@ const SectionRouting = ({ initialSection }: SectionRoutingProps) => {
   useEffect(() => {
     if (!initialSection || initialSection === "home") return;
 
-    const element = document.getElementById(initialSection);
-    if (!element) return;
+    const sectionElement = document.getElementById(initialSection);
+    if (!sectionElement) return;
+
+    // A hash can point at something inside the section (/classes#class-times).
+    // One left over from another section is ignored.
+    const hashTarget = document.getElementById(window.location.hash.slice(1));
+    const element =
+      hashTarget && sectionElement.contains(hashTarget)
+        ? hashTarget
+        : sectionElement;
 
     let cancelled = false;
 
