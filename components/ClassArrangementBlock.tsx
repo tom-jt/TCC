@@ -43,7 +43,7 @@ const ClassArrangementBlock = ({
 
       {/* gap-px over a hairline background draws the dividers, so the grid has
           sharp 1px rules instead of each cell carrying its own border. */}
-      <ul className="grid grid-cols-1 sm:grid-cols-2 xl:grid-cols-3 gap-px border border-hairline bg-hairline">
+      <ul className="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-1 lg:grid-cols-2 gap-px border border-hairline bg-hairline">
         {schedule.map((slot, index) => {
           const { label, when } = splitSlot(slot);
 
@@ -57,7 +57,7 @@ const ClassArrangementBlock = ({
                   {label}
                 </span>
               )}
-              <span className="tabular text-base md:text-lg text-neutral-800 dark:text-neutral-200">
+              <span className="tabular wrap-anywhere text-base md:text-lg text-neutral-800 dark:text-neutral-200">
                 {/* Word joiners keep a range like "3:30–5:30pm" on one line. */}
                 {when.replace(/–/g, "\u2060–\u2060")}
               </span>
